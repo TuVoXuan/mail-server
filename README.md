@@ -23,4 +23,6 @@ cp .env.example .env
 pnpm lint
 ```
 
+`pnpm install` cũng cài Git hooks để kiểm tra mã và thông điệp commit khi bạn commit.
+
 Xem [quy ước làm việc](CONTRIBUTING.md) trước khi tạo nhánh.
