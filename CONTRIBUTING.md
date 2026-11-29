@@ -23,8 +23,25 @@
 
 ## Commit
 
-Theo [Conventional Commits](https://www.conventionalcommits.org/): `<loại>: <mô tả>`.
-Ví dụ: `feat: nhận thư ở cổng 25`.
+Theo [Conventional Commits](https://www.conventionalcommits.org/): `<loại>: <mô tả>`, có thể thêm
+phạm vi: `<loại>(<phạm vi>): <mô tả>`. Ví dụ: `feat(postfix): nhận thư ở cổng 25`.
+
+- Loại hợp lệ: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `build`, `perf`, `style`,
+  `revert`.
+- Mô tả bắt đầu bằng **chữ thường**, không có dấu chấm cuối. `feat: Đổi cổng` bị từ chối.
+- Dòng đầu tối đa 100 ký tự.
+
+## Git hooks
+
+`pnpm install` tự cài hai hook:
+
+| Hook         | Việc làm                                                          |
+| ------------ | ----------------------------------------------------------------- |
+| `pre-commit` | Chạy ESLint và Prettier trên các tệp đang commit, tự sửa nếu được |
+| `commit-msg` | Kiểm tra thông điệp commit bằng commitlint                        |
+
+Không dùng `git commit --no-verify` để bỏ qua. Nếu hook báo `command not found` khi commit từ ứng
+dụng đồ họa, thêm lệnh nạp Node (fnm, nvm...) vào `~/.config/husky/init.sh`.
 
 ## Trước khi mở PR
 
