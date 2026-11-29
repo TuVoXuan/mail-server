@@ -1,0 +1,31 @@
+# Phụ thuộc và kết quả build
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Biến môi trường: chỉ commit tệp mẫu
+.env
+.env.*
+!.env.example
+
+# Khóa và chứng chỉ (DKIM, TLS)
+*.key
+*.pem
+*.p12
+dkim/
+certs/
+letsencrypt/
+
+# Dữ liệu chạy và bản sao lưu
+/data/
+maildir/
+Maildir/
+backups/
+*.dump
+*.sql.gz
+
+# Khác
+*.log
+.DS_Store
+Thumbs.db
