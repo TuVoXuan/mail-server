@@ -1,6 +1,6 @@
 # ADR-003: Gửi thư đi trực tiếp qua cổng 25
 
-- Trạng thái: Đề xuất
+- Trạng thái: Chấp nhận
 - Ngày: 2026-11-28
 
 ## Bối cảnh

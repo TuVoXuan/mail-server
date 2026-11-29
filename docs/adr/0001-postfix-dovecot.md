@@ -1,6 +1,6 @@
 # ADR-001: Dùng Postfix và Dovecot thay vì tự viết mail server
 
-- Trạng thái: Đề xuất
+- Trạng thái: Chấp nhận
 - Ngày: 2026-11-29
 
 ## Bối cảnh
