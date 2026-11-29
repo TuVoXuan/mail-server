@@ -1,6 +1,6 @@
 # ADR-002: Dovecot là nơi duy nhất giữ thư gốc
 
-- Trạng thái: Đề xuất
+- Trạng thái: Chấp nhận
 - Ngày: 2026-11-29
 
 ## Bối cảnh
